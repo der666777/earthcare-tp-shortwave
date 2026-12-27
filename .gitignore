@@ -1,0 +1,23 @@
+# Keep data, numerical output and local configuration out of Git.
+*
+!*/
+!*.py
+!README.md
+!requirements.txt
+!.gitignore
+!.gitattributes
+!docs/*.md
+!docs/*.sha256
+!docs/*.tsv
+.git/
+**/__pycache__/
+**/.env*
+**/.venv/
+**/env/
+**/venv/
+**/dependencies/
+**/site-packages/
+**/data/
+**/native/
+**/results/
+**/qa/
